@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Bridge structural risk by bridge">
+<rect width="880" height="460" fill="#1a0a0a"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff0f0">ARA 1078 — Overall bridge risk (0-10)</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#f5c6c6">Ponte Aurora</text>
+<rect x="250" y="86" width="376.9" height="34" rx="9" fill="#ff5a5a"/>
+<text x="638.9" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">8.02 critical</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#f5c6c6">Ponte do Porto</text>
+<rect x="250" y="150" width="326.2" height="34" rx="9" fill="#ff8a5a"/>
+<text x="588.2" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.94 high</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#f5c6c6">Ponte Serra Azul</text>
+<rect x="250" y="214" width="293.8" height="34" rx="9" fill="#ff8a5a"/>
+<text x="555.8" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.25 high</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#f5c6c6">Ponte do Farol</text>
+<rect x="250" y="278" width="277.3" height="34" rx="9" fill="#ff8a5a"/>
+<text x="539.3" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.90 high</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#f5c6c6">Ponte Jardim</text>
+<rect x="250" y="342" width="102.9" height="34" rx="9" fill="#34d399"/>
+<text x="364.9" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.19 low</text>
+</svg>

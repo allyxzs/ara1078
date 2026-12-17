@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1078 logo">
+<rect width="240" height="240" rx="52" fill="#0a1018"/>
+<path d="M20 150 Q120 60 220 150" fill="none" stroke="#ff5a5a" stroke-width="12" stroke-linecap="round"/>
+<line x1="14" y1="150" x2="226" y2="150" stroke="#ff8a5a" stroke-width="12" stroke-linecap="round"/>
+<line x1="70" y1="150" x2="70" y2="104" stroke="#ff5a5a" stroke-width="8"/>
+<line x1="120" y1="150" x2="120" y2="86" stroke="#ff5a5a" stroke-width="8"/>
+<line x1="170" y1="150" x2="170" y2="104" stroke="#ff5a5a" stroke-width="8"/>
+<path d="M20 190 q25 -14 50 0 t50 0 t50 0 t50 0" fill="none" stroke="#ff8a5a" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+<circle cx="120" cy="150" r="10" fill="#ffffff"/>
+</svg>
