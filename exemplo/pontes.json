@@ -1,0 +1,39 @@
+{
+  "bridges": [
+    {
+      "name": "Ponte Aurora",
+      "corrosion": 8.5,
+      "cracks": 7.9,
+      "overload": 9.0,
+      "flood_exposure": 6.5
+    },
+    {
+      "name": "Ponte do Farol",
+      "corrosion": 6.2,
+      "cracks": 5.4,
+      "overload": 7.1,
+      "flood_exposure": 5.0
+    },
+    {
+      "name": "Ponte Serra Azul",
+      "corrosion": 7.4,
+      "cracks": 8.1,
+      "overload": 4.2,
+      "flood_exposure": 3.8
+    },
+    {
+      "name": "Ponte Jardim",
+      "corrosion": 2.1,
+      "cracks": 1.6,
+      "overload": 3.0,
+      "flood_exposure": 2.4
+    },
+    {
+      "name": "Ponte do Porto",
+      "corrosion": 5.8,
+      "cracks": 6.6,
+      "overload": 8.4,
+      "flood_exposure": 7.7
+    }
+  ]
+}
